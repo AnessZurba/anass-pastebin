@@ -1,6 +1,6 @@
 # Hacker's Keyboard Reborn — Privacy Policy
 
-**Effective: December 7, 2026** · Earlier versions: see this file's history.
+**Effective: December 12, 2026** · Earlier versions: see this file's history.
 
 This privacy policy covers the Android keyboard app **Hacker's Keyboard Reborn** (HKR),
 published on Google Play by **Anass AlZurba** — "we" below.
@@ -29,7 +29,7 @@ typing in.
 | **Learned words and word pairs** (on by default) | To suggest words you use. Never learned in password, private/incognito, no-suggestion, web address, e-mail, search-filter or number fields. | Fade over time unless you keep using them. Erase: Settings › Typing & suggestions › **Forget learned words**. Stop: turn off **Learn from my typing**. |
 | **Words you save** from the suggestion strip | Same as above. | Until you remove them: long-press the word in the strip, or Forget learned words. |
 | **Words for adaptive key targets** (on by default): words you type, with a count that stops at 10 and no times | To make the likely next letter easier to hit. Same field exclusions as learned words. | Until erased: Settings › Typing & suggestions › **Forget learned words**. Stop: turn off **Learn from my typing**. |
-| **Clipboard history** (on by default): text and images you copy while the keyboard is in use | To paste earlier clips. Clips the copying app marks as sensitive (such as passwords, Android 13 and later) are skipped. | Unpinned clips are removed after about a day; pinned clips stay until you unpin or delete them. Erase: the clipboard panel, or Settings › Toolbar & clipboard › **Clear clipboard history**. Turning history off deletes the unpinned clips at once. |
+| **Clipboard history** (on by default): text and images you copy while the keyboard is in use | To paste earlier clips. Clips the copying app marks as sensitive (such as passwords, Android 13 and later) are skipped. | Unpinned clips are removed after a day and only the newest 50 are kept, unless you change this in Settings › Toolbar & clipboard (**Keep clips for**: 1 hour, 6 hours, 1 day, 1 week or no time limit; **Keep up to**: 20, 50 or 100 clips). Pinned clips stay until you unpin or delete them. Erase: the clipboard panel, or Settings › Toolbar & clipboard › **Clear clipboard history**. Turning history off deletes the unpinned clips at once. |
 | **The "recently copied" chip** (on by default): shows your newest clip for 3 minutes after you copy it | To paste it with one tap. Not shown for sensitive clips or in password and private fields. Works from the current clip only and keeps no copy. | Nothing is stored. Stop: Settings › Toolbar & clipboard › turn off **Suggest recently copied**. |
 | **Text shortcuts** you create (a short code and the text it stands for) | To offer the text when you type the code. Never offered in password or private fields. | Until you delete them: Settings › Typing & suggestions › **Text shortcuts**. Forget learned words and Reset all settings keep them. |
 | **Recently used emoji** and skin-tone choices | To show them first. | Until you clear the app's storage or uninstall. |
