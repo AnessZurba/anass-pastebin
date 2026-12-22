@@ -1,6 +1,6 @@
 # Hacker's Keyboard Reborn — Privacy Policy
 
-**Effective: December 12, 2026** · Earlier versions: see this file's history.
+**Effective: December 22, 2026** · Earlier versions: see this file's history.
 
 This privacy policy covers the Android keyboard app **Hacker's Keyboard Reborn** (HKR),
 published on Google Play by **Anass AlZurba** — "we" below.
@@ -13,7 +13,8 @@ Contact: **aness.zurba@gmail.com**.
   crash-reporting or other third-party data services, and has no accounts.
 - What the keyboard remembers stays **on your device**, in storage other apps cannot read,
   and you can erase it.
-- We only receive what you choose to send us yourself, for example by e-mail.
+- We only receive what you choose to send us yourself, for example by e-mail, plus the crash
+  statistics Google Play gives every developer (see the crash report row below).
 
 ## What a keyboard sees
 
@@ -26,24 +27,26 @@ typing in.
 
 | What | Why | How long / how to erase it |
 |---|---|---|
-| **Learned words and word pairs** (on by default) | To suggest words you use. Never learned in password, private/incognito, no-suggestion, web address, e-mail, search-filter or number fields, or while the keyboard's **Incognito** button is on. | Fade over time unless you keep using them. Erase: Settings › Typing & suggestions › **Forget learned words**. Stop: turn off **Learn from my typing**. |
+| **Learned words and word pairs** (once you turn on Word suggestions, which is off by default) | To suggest words you use. Never learned in password, private/incognito, no-suggestion, web address, e-mail, search-filter or number fields, or while the keyboard's **Incognito** button is on. | Fade over time unless you keep using them. Erase: Settings › Typing & suggestions › **Forget learned words**. Stop: turn off **Learn from my typing**. |
 | **Words you save** from the suggestion strip | Same as above. | Until you remove them: long-press the word in the strip, or Forget learned words. |
-| **Words for adaptive key targets** (on by default): words you type, with a count that stops at 10 and no times | To make the likely next letter easier to hit. Same field exclusions as learned words. | Until erased: Settings › Typing & suggestions › **Forget learned words**. Stop: turn off **Learn from my typing**. |
-| **Clipboard history** (on by default): text and images you copy while the keyboard is in use | To paste earlier clips. Clips the copying app marks as sensitive (such as passwords, Android 13 and later) are skipped, and nothing is added while Incognito is on. | Unpinned clips are removed after a day and only the newest 50 are kept, unless you change this in Settings › Toolbar & clipboard (**Keep clips for**: 1 hour, 6 hours, 1 day, 1 week or no time limit; **Keep up to**: 20, 50 or 100 clips). Pinned clips stay until you unpin or delete them. Erase: the clipboard panel, or Settings › Toolbar & clipboard › **Clear clipboard history**. Turning history off deletes the unpinned clips at once. |
-| **The "recently copied" chip** (on by default): shows your newest clip for 3 minutes after you copy it | To paste it with one tap. Not shown for sensitive clips, in password and private fields, or while Incognito is on. Works from the current clip only and keeps no copy. | Nothing is stored. Stop: Settings › Toolbar & clipboard › turn off **Suggest recently copied**. |
+| **Words for adaptive key targets** (on by default): words you type, with a count that stops at 10, and words you went back to correct, with a count that stops at 3; no times | To make the likely next letter easier to hit. Same field exclusions as learned words. | Until erased: Settings › Typing & suggestions › **Forget learned words**. Stop: turn off **Learn from my typing**. |
+| **Clipboard history** (on by default): text and images you copy while the keyboard is in use, including the item already on the clipboard when the keyboard starts or opens | To paste earlier clips. Clips the copying app marks as sensitive (such as passwords, Android 13 and later) are skipped, and nothing is added while Incognito is on. Copies made while a password or private field is open are not added either. Text over 20,000 characters and images over 15 MB are not kept. | Unpinned clips are removed after a day, the next time you open the keyboard, and only the newest 50 are kept (at most 20 of them images), unless you change this in Settings › Toolbar & clipboard (**Keep clips for**: 1 hour, 6 hours, 1 day, 1 week or no time limit; **Keep up to**: 20, 50 or 100 clips). Pinned clips stay until you unpin or delete them. Erase: the clipboard panel, or Settings › Toolbar & clipboard › **Clear clipboard history**. Turning history off deletes the unpinned clips at once. |
+| **The "recently copied" chip** (on by default): shows your newest clip for 3 minutes after you copy it | To paste it with one tap. Not shown for sensitive clips, in password and private fields, or while Incognito is on. Works from the current clip only and keeps no copy, except the temporary copy of an image you paste from it (see below). | Nothing else is stored. Stop: Settings › Toolbar & clipboard › turn off **Suggest recently copied**. |
 | **Text shortcuts** you create (a short code and the text it stands for) | To offer the text when you type the code. Never offered in password or private fields. | Until you delete them: Settings › Typing & suggestions › **Text shortcuts**. Forget learned words and Reset all settings keep them. |
 | **Recently used emoji** and skin-tone choices | To show them first. Not recorded in password and private fields, or while Incognito is on. | Until you clear the app's storage or uninstall. |
 | **Dictionaries you import** | Word suggestions for more languages. | Settings › Languages › Dictionaries › Remove. |
 | **Your settings and themes** | To remember your choices. | Settings › Advanced › Reset all settings, or clear the app's storage. |
-| **A temporary copy of an image you pick** from the emoji panel, or paste from the "recently copied" chip | To insert it into the app you are typing in. | Replaced by your next pick; Android may also clear it. |
-| **The last crash report**, if the keyboard crashed: app version, device model, Android version and technical details of the error | So you can choose to send it to us yourself. It is never sent automatically. | Deleted when you tap Copy or Dismiss, replaced by the next crash. |
+| **A temporary copy of an image you pick** from the emoji panel, or paste from the "recently copied" chip | To insert it into the app you are typing in. | Replaced the next time you pick, or paste, an image the same way; Android may also clear it. |
+| **The last crash report**, if the keyboard crashed: app version, device model, Android version and technical details of the error | So you can choose to send it to us yourself. HKR never sends it. Separately, if you installed HKR from Google Play and share usage and diagnostics data with Google, Google shows us crash and performance statistics (error details, device model, Android version). Google collects this, not HKR; you can turn it off in your device's Google settings. | Deleted when you tap Copy or Dismiss, replaced by the next crash. |
 
 Uninstalling the app, or clearing its storage in Android's settings, deletes all of it.
 
 ## Android's personal dictionary
 
 When word suggestions are on, HKR reads the words in Android's personal dictionary (in your
-device's language settings) to suggest them. It never changes them or stores them anywhere else.
+device's language settings) to suggest them. It never changes them. HKR copies entries only if you tap **Import from personal
+dictionary** in Text shortcuts; that copies the entries that have a shortcut into HKR's text
+shortcuts.
 
 ## When something leaves the keyboard — only when you ask
 
@@ -65,7 +68,8 @@ device's language settings) to suggest them. It never changes them or stores the
 ## Backups
 
 If your device's backup is on, Android can back up and transfer HKR's **settings** (for
-example to your Google account or a new phone). Learned and saved words, key-target words, text shortcuts,
+example to your Google account or a new phone). A phone-to-phone transfer can also copy the
+dictionaries you imported. Learned and saved words, key-target words, text shortcuts,
 clipboard history, emoji history and crash reports are never included.
 
 ## Security
