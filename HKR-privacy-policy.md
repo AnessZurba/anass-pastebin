@@ -1,6 +1,6 @@
 # Hacker's Keyboard Reborn — Privacy Policy
 
-**Effective: December 22, 2026** · Earlier versions: see this file's history.
+**Effective: December 23, 2026** · Earlier versions: see this file's history.
 
 This privacy policy covers the Android keyboard app **Hacker's Keyboard Reborn** (HKR),
 published on Google Play by **Anass AlZurba** — "we" below.
@@ -33,6 +33,7 @@ typing in.
 | **Clipboard history** (on by default): text and images you copy while the keyboard is in use, including the item already on the clipboard when the keyboard starts or opens | To paste earlier clips. Clips the copying app marks as sensitive (such as passwords, Android 13 and later) are skipped, and nothing is added while Incognito is on. Copies made while a password or private field is open are not added either. Text over 20,000 characters and images over 15 MB are not kept. | Unpinned clips are removed after a day, the next time you open the keyboard, and only the newest 50 are kept (at most 20 of them images), unless you change this in Settings › Toolbar & clipboard (**Keep clips for**: 1 hour, 6 hours, 1 day, 1 week or no time limit; **Keep up to**: 20, 50 or 100 clips). Pinned clips stay until you unpin or delete them. Erase: the clipboard panel, or Settings › Toolbar & clipboard › **Clear clipboard history**. Turning history off deletes the unpinned clips at once. |
 | **The "recently copied" chip** (on by default): shows your newest clip for 3 minutes after you copy it | To paste it with one tap. Not shown for sensitive clips, in password and private fields, or while Incognito is on. Works from the current clip only and keeps no copy, except the temporary copy of an image you paste from it (see below). | Nothing else is stored. Stop: Settings › Toolbar & clipboard › turn off **Suggest recently copied**. |
 | **Text shortcuts** you create (a short code and the text it stands for) | To offer the text when you type the code. Never offered in password or private fields. | Until you delete them: Settings › Typing & suggestions › **Text shortcuts**. Forget learned words and Reset all settings keep them. |
+| **My details** you add: your own emails, postal addresses and phone numbers | To fill them in with one tap: they are offered above the keys in email, postal address and phone number fields, or when you open the My details panel. A new email you type in an email field is saved only if you tap **Save this email?**. Never offered in password or private fields, on the lock screen, or while Incognito is on. | Until you delete them: Settings › Typing & suggestions › **My details**. Forget learned words and Reset all settings keep them. Stop the question: turn off **Ask to save new emails**. |
 | **Recently used emoji** and skin-tone choices | To show them first. Not recorded in password and private fields, or while Incognito is on. | Until you clear the app's storage or uninstall. |
 | **Dictionaries you import** | Word suggestions for more languages. | Settings › Languages › Dictionaries › Remove. |
 | **Your settings and themes** | To remember your choices. | Settings › Advanced › Reset all settings, or clear the app's storage. |
@@ -70,7 +71,7 @@ shortcuts.
 If your device's backup is on, Android can back up and transfer HKR's **settings** (for
 example to your Google account or a new phone). A phone-to-phone transfer can also copy the
 dictionaries you imported. Learned and saved words, key-target words, text shortcuts,
-clipboard history, emoji history and crash reports are never included.
+My details, clipboard history, emoji history and crash reports are never included.
 
 ## Security
 
